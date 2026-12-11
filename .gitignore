@@ -1,0 +1,32 @@
+# 测试/调试临时产物（headless Chrome profile，体积巨大）
+_cdp/
+_tprof*/
+_dom*.html
+_t_*.html
+_t_*.vbs
+_patch_*.py
+_mcp_probe.py
+_mem*.py
+_diag.log
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 运行时产物（每台机器自己生成，不进仓库）
+*.log
+proxy.log*
+ui_state.json
+mock_last.json
+
+# 本地 agent 工作区（含内部笔记）
+.workbuddy/
+
+# 凭据类，永远不推
+*.keystore
+*.jks
+*.pem
+.env
+.github_token

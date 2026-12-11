@@ -1,0 +1,544 @@
+{
+ "cross|15007001": {
+  "key": "cross|15007001",
+  "kind": "cross",
+  "pid": 15007001,
+  "actid": 70321,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1794824311227,
+  "raw": "{\"data\":[{\"state\":1,\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"id\":70321},{\"id\":70322,\"fail\":[{\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[15007001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 21:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[8100002] starttime:[2040-11-08 00:00:00] overtime:[2040-11-09 21:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":70323,\"fail\":[{\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[15007001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 21:59:59]) conflit (actName:[亚瑟王传说（不延迟）] ",
+  "actidSrc": "开启返回主实例 id（按原返回补录）"
+ },
+ "cross|15002001": {
+  "key": "cross|15002001",
+  "kind": "cross",
+  "pid": 15002001,
+  "actid": 70338,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1794824621939,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"data\":[{\"state\":1,\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"id\":70338},{\"id\":70339,\"fail\":[{\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[15002001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 21:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[8100002] starttime:[2040-11-08 00:00:00] overtime:[2040-11-09 21:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":70340,\"fail\":[{\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[15002001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 21:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[8100002] starttime:[2040-11-08 00:00:00] overtime:[2040-11-09 21:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":70341,\"fail\":[{\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[15002001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 21:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[15002001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 21:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":70342,\"fail\":[{\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[15002001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 21:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[15002001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 21:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":70343,\"fail\":[{\"reason\":\"openActivity (actName:[所有尼伯龙根宝藏活动礼包] pid[4001010] fatherPid:[15002001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 21:59:59]) conflit (actName:[所有尼伯龙根宝藏活动礼包] pid[4001010] fatherPid:[15002001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 21:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":70344,\"fail\":[{\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[15002001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 22:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[8100002] starttime:[2040-11-08 00:00:00] overtime:[2040-11-09 22:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":70345,\"fail\":[{\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[15002001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 22:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[8100002] starttime:[2040-11-08 00:00:00] overtime:[2040-11-09 22:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":70346,\"fail\":[{\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15002001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 22:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15014001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 22:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":70347,\"fail\":[{\"reason\":\"openActivity (actName:[限时福利-挑战令消耗-尼伯龙根] pid[5035004] fatherPid:[15002001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 22:59:59]) conflit (actName:[限时福利-挑战令消耗-尼伯龙根] pid[5035004] fatherPid:[15002001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 22:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true}],\"result\":true,\"msg\":\"success\"}"
+ },
+ "local|13024001": {
+  "key": "local|13024001",
+  "kind": "local",
+  "pid": 13024001,
+  "actid": 70355,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1794831987772,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"data\":[{\"id\":70355,\"success\":[{\"state\":1,\"kids\":[50002,50001]}]},{\"id\":70356,\"fail\":[{\"reason\":\"openActivity (actName:[神秘沙漠礼包] pid[4001103] fatherPid:[13024001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-09 21:59:59]) conflit (actName:[神秘沙漠礼包] pid[4001103] fatherPid:[13024001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-09 21:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":70357,\"fail\":[{\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13024001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-09 22:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[8100002] starttime:[2040-11-08 00:00:00] overtime:[2040-11-09 22:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":70358,\"fail\":[{\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13024001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-09 22:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[8100002] starttime:[2040-11-08 00:00:00] overtime:[2040-11-09 22:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":70359,\"fail\":[{\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13024001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-09 22:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15014001] starttime:[2040-11-09 10:00:00] overtime:[2040-11-11 22:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true}],\"result\":true,\"msg\":\"success\"}"
+ },
+ "cross|10106002": {
+  "key": "cross|10106002",
+  "kind": "cross",
+  "pid": 10106002,
+  "actid": 35,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1794966262677,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"data\":[{\"id\":35,\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1},{\"id\":36,\"fail\":[{\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[10106002] starttime:[2026-11-19 10:00:00] overtime:[2026-11-20 21:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13002005] starttime:[2026-11-18 10:00:00] overtime:[2026-11-19 21:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":37,\"fail\":[{\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[10106002] starttime:[2026-11-19 10:00:00] overtime:[2026-11-20 21:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13002005] starttime:[2026-11-18 10:00:00] overtime:[2026-11-19 21:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":38,\"fail\":[{\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[10106002] starttime:[2026-11-19 10:00:00] overtime:[2026-11-20 21:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[13002005] starttime:[2026-11-18 10:00:00] overtime:[2026-11-19 21:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":39,\"fail\":[{\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[10106002] starttime:[2026-11-19 10:00:00] overtime:[2026-11-20 21:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[13002005] starttime:[2026-11-18 10:00:00] overtime:[2026-11-19 21:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":40,\"isSub\":true,\"success\":[{\"state\":1,\"kids\":[50002,50001]}]},{\"id\":41,\"isSub\":true,\"success\":[{\"state\":1,\"kids\":[50002,50001]}]},{\"id\":42,\"fail\":[{\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[10106002] starttime:[2026-11-19 10:00:00] overtime:[2026-11-20 22:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13002005] starttime:[2026-11-18 10:00:00] overtime:[2026-11-19 22:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":43,\"fail\":[{\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[10106002] starttime:[2026-11-19 10:00:00] overtime:[2026-11-20 22:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13002005] starttime:[2026-11-18 10:00:00] overtime:[2026-11-19 22:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":44,\"fail\":[{\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[10106002] starttime:[2026-11-19 10:00:00] overtime:[2026-11-20 22:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13002005] starttime:[2026-11-18 10:00:00] overtime:[2026-11-19 22:59:59])\",\"kids\":[50002,50001]}],\"isSub\":true},{\"id\":45,\"isSub\":true,\"success\":[{\"state\":1,\"kids\":[50002,50001]}]},{\"id\":46,\"isSub\":true,\"success\":[{\"state\":1,\"kids\":[50002,50001]}]}],\"msg\":\"success\",\"result\":true}"
+ },
+ "cross|15002002": {
+  "key": "cross|15002002",
+  "kind": "cross",
+  "pid": 15002002,
+  "actid": 2806,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796871896794,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2806},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[15002002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2807},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[15002002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2808},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[15002002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2809},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[15002002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2810},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2811},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[15002002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2812},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[15002002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2813},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15002002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2814},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2815}]}"
+ },
+ "cross|15006001": {
+  "key": "cross|15006001",
+  "kind": "cross",
+  "pid": 15006001,
+  "actid": 1093,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1795511756181,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"data\":[{\"state\":1,\"id\":1093,\"success\":{\"kidArray\":{\"50001\":[50001,50002]}}},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[15006001] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1094,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[15006001] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1095,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[15006001] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1096,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[15006001] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1097,\"isSub\":true},{\"success\":[{\"kids\":[50002,50001],\"state\":1}],\"id\":1098,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[15006001] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 21:59:59])\"}],\"id\":1099,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[15006001] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 21:59:59])\"}],\"id\":1100,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15006001] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 21:59:59])\"}],\"id\":1101,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-战斗令消耗-三周后竞技场通用] pid[5035005] fatherPid:[15006001] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 21:59:59]) conflit (actName:[限时福利-战斗令消耗-三周后竞技场通用] pid[5035005] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 21:59:59])\"}],\"id\":1102,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-追杀令消耗-三周后竞技场通用] pid[5035006] fatherPid:[15006001] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 21:59:59]) conflit (actName:[限时福利-追杀令消耗-三周后竞技场通用] pid[5035006] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 21:59:59])\"}],\"id\":1103,\"isSub\":true}],\"msg\":\"success\"}"
+ },
+ "cross|15018003": {
+  "key": "cross|15018003",
+  "kind": "cross",
+  "pid": 15018003,
+  "actid": 2855,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796871897996,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2855},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[15018003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2856},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[15018003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2857},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[15018003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2858},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[15018003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2859},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2860},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[15018003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2861},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[15018003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2862},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15018003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2863}]}"
+ },
+ "cross|15024002": {
+  "key": "cross|15024002",
+  "kind": "cross",
+  "pid": 15024002,
+  "actid": 2864,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796871898114,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2864},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[15024002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2865},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[15024002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2866},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[15024002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2867},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[15024002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2868},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2869},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[15024002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2870},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[15024002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2871},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15024002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2872}]}"
+ },
+ "cross|15027001": {
+  "key": "cross|15027001",
+  "kind": "cross",
+  "pid": 15027001,
+  "actid": 2962,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796895079442,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2962},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[荣耀争锋礼包] pid[4001107] fatherPid:[15027001] starttime:[2027-12-04 09:00:00] overtime:[2027-12-06 20:59:59]) conflit (actName:[荣耀争锋礼包] pid[4001107] fatherPid:[15027001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2963}]}"
+ },
+ "cross|20007001": {
+  "key": "cross|20007001",
+  "kind": "cross",
+  "pid": 20007001,
+  "actid": 2884,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796871898408,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2884},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2885}]}"
+ },
+ "cross|20017001": {
+  "key": "cross|20017001",
+  "kind": "cross",
+  "pid": 20017001,
+  "actid": 2886,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796871898502,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2886},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2887}]}"
+ },
+ "cross|23006001": {
+  "key": "cross|23006001",
+  "kind": "cross",
+  "pid": 23006001,
+  "actid": 2888,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796871898573,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{}},\"state\":1,\"id\":2888},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2889}]}"
+ },
+ "cross|15007002": {
+  "key": "cross|15007002",
+  "kind": "cross",
+  "pid": 15007002,
+  "actid": 1104,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1795511756300,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"data\":[{\"state\":1,\"id\":1104,\"success\":{\"kidArray\":{\"50001\":[50001,50002]}}},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[15007002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1105,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[15007002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1106,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[15007002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1107,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[15007002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1108,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[厄夜古堡礼包] pid[4001061] fatherPid:[15007002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[厄夜古堡礼包] pid[4001061] fatherPid:[13007003] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1109,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[15007002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 21:59:59])\"}],\"id\":1110,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[15007002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 21:59:59])\"}],\"id\":1111,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15007002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 21:59:59])\"}],\"id\":1112,\"isSub\":true}],\"msg\":\"success\"}"
+ },
+ "cross|15013002": {
+  "key": "cross|15013002",
+  "kind": "cross",
+  "pid": 15013002,
+  "actid": 2836,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796871897715,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2836},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[15013002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2837},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[15013002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2838},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[15013002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2839},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[15013002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2840},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2841},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[15013002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2842},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[15013002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2843},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15013002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2844}]}"
+ },
+ "cross|15014002": {
+  "key": "cross|15014002",
+  "kind": "cross",
+  "pid": 15014002,
+  "actid": 2845,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796871897876,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2845},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[15014002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2846},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[15014002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2847},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[15014002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2848},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[15014002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2849},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2850},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2851},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[15014002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2852},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[15014002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2853},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15014002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2854}]}"
+ },
+ "local|13002005": {
+  "key": "local|13002005",
+  "kind": "local",
+  "pid": 13002005,
+  "actid": 2902,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796888253194,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"id\":2902},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13002005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2903},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13002005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2904},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[13002005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2905},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[13002005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2906},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[所有尼伯龙根宝藏活动礼包] pid[4001010] fatherPid:[13002005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[所有尼伯龙根宝藏活动礼包] pid[4001010] fatherPid:[15002002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2907},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13002005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2908},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13002005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2909},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13002005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2910},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-挑战令消耗-尼伯龙根] pid[5035004] fatherPid:[13002005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-挑战令消耗-尼伯龙根] pid[5035004] fatherPid:[15002002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2911}]}"
+ },
+ "local|13007003": {
+  "key": "local|13007003",
+  "kind": "local",
+  "pid": 13007003,
+  "actid": 2912,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796888253259,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"id\":2912},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13007003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2913},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13007003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2914},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[厄夜古堡礼包] pid[4001061] fatherPid:[13007003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[厄夜古堡礼包] pid[4001061] fatherPid:[15007004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2915},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13007003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2916},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13007003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2917},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13007003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2918}]}"
+ },
+ "local|13013003": {
+  "key": "local|13013003",
+  "kind": "local",
+  "pid": 13013003,
+  "actid": 2919,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796888253327,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"id\":2919},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13013003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2920},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13013003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2921},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[13013003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2922},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[13013003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2923},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[怪物围城礼包] pid[4001077] fatherPid:[13013003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[怪物围城礼包] pid[4001077] fatherPid:[15013002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2924},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13013003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2925},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13013003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2926},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13013003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2927}]}"
+ },
+ "local|13014003": {
+  "key": "local|13014003",
+  "kind": "local",
+  "pid": 13014003,
+  "actid": 2928,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796888253390,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"id\":2928},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13014003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2929},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13014003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2930},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[假面舞会礼包] pid[4001079] fatherPid:[13014003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[假面舞会礼包] pid[4001079] fatherPid:[15014002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2931},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-魅力值涨幅-三周后所有魅力类] pid[5031003] fatherPid:[13014003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[限时福利-魅力值涨幅-三周后所有魅力类] pid[5031003] fatherPid:[15014002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2932},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13014003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2933},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13014003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2934},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13014003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2935}]}"
+ },
+ "local|14008001": {
+  "key": "local|14008001",
+  "kind": "local",
+  "pid": 14008001,
+  "actid": 2954,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796888253627,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"id\":2954},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2955}]}"
+ },
+ "local|13028004": {
+  "key": "local|13028004",
+  "kind": "local",
+  "pid": 13028004,
+  "actid": 2943,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796888253511,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"id\":2943},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13028004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2944},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13028004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2945},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[13028004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2946},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[13028004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2947},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[魔法之塔礼包] pid[4001111] fatherPid:[13028004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[魔法之塔礼包] pid[4001111] fatherPid:[15028003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2948},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13028004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2949},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13028004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2950},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13028004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2951}]}"
+ },
+ "local|17039001": {
+  "key": "local|17039001",
+  "kind": "local",
+  "pid": 17039001,
+  "actid": 2958,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796888253723,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"id\":2958},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2959},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2960}]}"
+ },
+ "local|8106005": {
+  "key": "local|8106005",
+  "kind": "local",
+  "pid": 8106005,
+  "actid": 2890,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796888253119,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"id\":2890},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[8106005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2891},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[8106005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2892},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[8106005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2893},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[8106005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2894},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[所有竞技场榜礼包] pid[4001006] fatherPid:[8106005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[所有竞技场榜礼包] pid[4001006] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2895},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[兑换活动-骑士技能点] pid[1005002] fatherPid:[8106005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[兑换活动-骑士技能点] pid[1005002] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2896},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[8106005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2897},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[8106005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2898},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[8106005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2899},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-战斗令消耗-三周后竞技场通用] pid[5035005] fatherPid:[8106005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-战斗令消耗-三周后竞技场通用] pid[5035005] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2900},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-追杀令消耗-三周后竞技场通用] pid[5035006] fatherPid:[8106005] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-追杀令消耗-三周后竞技场通用] pid[5035006] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2901}]}"
+ },
+ "local|13024003": {
+  "key": "local|13024003",
+  "kind": "local",
+  "pid": 13024003,
+  "actid": 2936,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796888253458,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"id\":2936},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13024003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2937},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13024003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2938},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[神秘沙漠礼包] pid[4001103] fatherPid:[13024003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[神秘沙漠礼包] pid[4001103] fatherPid:[15024002] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2939},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13024003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2940},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13024003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2941},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13024003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2942}]}"
+ },
+ "local|14001001": {
+  "key": "local|14001001",
+  "kind": "local",
+  "pid": 14001001,
+  "actid": 2020,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796367465493,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"data\":[{\"success\":[{\"kids\":[50002,50001],\"state\":1}],\"id\":2020}],\"msg\":\"success\"}"
+ },
+ "local|14003001": {
+  "key": "local|14003001",
+  "kind": "local",
+  "pid": 14003001,
+  "actid": 1498,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1795746725181,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"data\":[{\"success\":[{\"kids\":[50002,50001],\"state\":1}],\"id\":1498}],\"msg\":\"success\"}"
+ },
+ "local|14005001": {
+  "key": "local|14005001",
+  "kind": "local",
+  "pid": 14005001,
+  "actid": 1499,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1795746725219,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"data\":[{\"success\":[{\"kids\":[50002,50001],\"state\":1}],\"id\":1499},{\"success\":[{\"kids\":[50002,50001],\"state\":1}],\"id\":1500,\"isSub\":true}],\"msg\":\"success\"}"
+ },
+ "cross|11106001": {
+  "key": "cross|11106001",
+  "kind": "cross",
+  "pid": 11106001,
+  "actid": 2794,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796871896588,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2794},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2795},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2796},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2797},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2798},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2799},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2800},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2801},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2802},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2803},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2804},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2805}]}"
+ },
+ "cross|15028002": {
+  "key": "cross|15028002",
+  "kind": "cross",
+  "pid": 15028002,
+  "actid": 1152,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1795511756864,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"data\":[{\"state\":1,\"id\":1152,\"success\":{\"kidArray\":{\"50001\":[50001,50002]}}},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[15028002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1153,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[15028002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1154,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[15028002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1155,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[15028002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1156,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[魔法之塔礼包] pid[4001111] fatherPid:[15028002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 20:59:59]) conflit (actName:[魔法之塔礼包] pid[4001111] fatherPid:[13028004] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 20:59:59])\"}],\"id\":1157,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[15028002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 21:59:59])\"}],\"id\":1158,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[15028002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 21:59:59])\"}],\"id\":1159,\"isSub\":true},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15028002] starttime:[2027-05-01 09:00:00] overtime:[2027-05-03 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[8106005] starttime:[2027-05-01 09:00:00] overtime:[2027-05-02 21:59:59])\"}],\"id\":1160,\"isSub\":true}],\"msg\":\"success\"}"
+ },
+ "cross|15006004": {
+  "key": "cross|15006004",
+  "kind": "cross",
+  "pid": 15006004,
+  "actid": 2816,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796871897453,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2816},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[15006004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2817},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[15006004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2818},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[15006004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2819},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[15006004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2820},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2821},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[15006004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2822},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[15006004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2823},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15006004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2824},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-战斗令消耗-三周后竞技场通用] pid[5035005] fatherPid:[15006004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-战斗令消耗-三周后竞技场通用] pid[5035005] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2825},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-追杀令消耗-三周后竞技场通用] pid[5035006] fatherPid:[15006004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-追杀令消耗-三周后竞技场通用] pid[5035006] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2826}]}"
+ },
+ "cross|15007004": {
+  "key": "cross|15007004",
+  "kind": "cross",
+  "pid": 15007004,
+  "actid": 2827,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796871897593,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2827},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[15007004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2828},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[15007004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2829},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[15007004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2830},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[15007004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2831},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2832},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[15007004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2833},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[15007004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2834},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15007004] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2835}]}"
+ },
+ "cross|15028003": {
+  "key": "cross|15028003",
+  "kind": "cross",
+  "pid": 15028003,
+  "actid": 2875,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796871898321,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2875},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[15028003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[著名学者（不延迟）] pid[6004001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2876},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[15028003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[亚瑟王传说（不延迟）] pid[6001001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 21:59:59])\"}],\"isSub\":true,\"id\":2877},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[四大史诗兑换] pid[6002001] fatherPid:[15028003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[四大史诗兑换] pid[6002001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2878},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[15028003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59]) conflit (actName:[传奇君王兑换（不延迟）] pid[6003001] fatherPid:[11106001] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 20:59:59])\"}],\"isSub\":true,\"id\":2879},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2880},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[15028003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-消耗金币（通用）] pid[5038001] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2881},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[15028003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-国力提升-3周后所有活动] pid[5001006] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2882},{\"fail\":[{\"kids\":[50002,50001],\"reason\":\"openActivity (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[15028003] starttime:[2027-12-03 09:00:00] overtime:[2027-12-05 21:59:59]) conflit (actName:[限时福利-使用资质卷轴-前3周后，所有的势力/资质/关卡/竞技场/血腥夫人/尼伯龙根的宝藏] pid[5007005] fatherPid:[13001002] starttime:[2027-12-03 00:00:00] overtime:[2027-12-05 22:59:59])\"}],\"isSub\":true,\"id\":2883}]}"
+ },
+ "local|1005001": {
+  "key": "local|1005001",
+  "kind": "local",
+  "pid": 1005001,
+  "actid": 1506,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1795857202776,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"data\":[{\"success\":[{\"kids\":[50002,50001],\"state\":1}],\"id\":1506}],\"msg\":\"success\"}"
+ },
+ "local|1005002": {
+  "key": "local|1005002",
+  "kind": "local",
+  "pid": 1005002,
+  "actid": 1507,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1795857202804,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"data\":[{\"success\":[{\"kids\":[50002,50001],\"state\":1}],\"id\":1507}],\"msg\":\"success\"}"
+ },
+ "cross|20021001": {
+  "key": "cross|20021001",
+  "kind": "cross",
+  "pid": 20021001,
+  "actid": 2595,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796866115707,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2595},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2596}]}"
+ },
+ "cross|20026001": {
+  "key": "cross|20026001",
+  "kind": "cross",
+  "pid": 20026001,
+  "actid": 2597,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796866115769,
+  "kids": [
+   50001,
+   50002
+  ],
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":{\"kidArray\":{\"50001\":[50001,50002]}},\"state\":1,\"id\":2597},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2598}]}"
+ },
+ "local|22004001": {
+  "key": "local|22004001",
+  "kind": "local",
+  "pid": 22004001,
+  "actid": 1715,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796042951513,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"data\":[{\"success\":[{\"kids\":[50002,50001],\"state\":1}],\"id\":1715}],\"msg\":\"success\"}"
+ },
+ "local|19002001": {
+  "key": "local|19002001",
+  "kind": "local",
+  "pid": 19002001,
+  "actid": 1716,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796043274060,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"data\":[{\"success\":[{\"kids\":[50002,50001],\"state\":1}],\"id\":1716}],\"msg\":\"success\"}"
+ },
+ "local|17004001": {
+  "key": "local|17004001",
+  "kind": "local",
+  "pid": 17004001,
+  "actid": 2022,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796442879633,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"data\":[{\"success\":[{\"kids\":[50002,50001],\"state\":1}],\"id\":2022},{\"success\":[{\"kids\":[50002,50001],\"state\":1}],\"id\":2023,\"isSub\":true},{\"success\":[{\"kids\":[50002,50001],\"state\":1}],\"id\":2024,\"isSub\":true}],\"msg\":\"success\"}"
+ },
+ "local|4001071": {
+  "key": "local|4001071",
+  "kind": "local",
+  "pid": 4001071,
+  "actid": 1919,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796214622395,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"data\":[{\"success\":[{\"kids\":[50002,50001],\"state\":1}],\"id\":1919}],\"msg\":\"success\"}"
+ },
+ "local|17010001": {
+  "key": "local|17010001",
+  "kind": "local",
+  "pid": 17010001,
+  "actid": 2956,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796888253673,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"id\":2956},{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"isSub\":true,\"id\":2957}]}"
+ },
+ "local|19001001": {
+  "key": "local|19001001",
+  "kind": "local",
+  "pid": 19001001,
+  "actid": 2961,
+  "env": "qa_建刚(大区5)",
+  "baseUrl": "http://10.0.0.244:10402",
+  "t": 1796888253758,
+  "actidSrc": "返回主实例 id",
+  "raw": "{\"result\":true,\"msg\":\"success\",\"data\":[{\"success\":[{\"state\":1,\"kids\":[50002,50001]}],\"id\":2961}]}"
+ }
+}
